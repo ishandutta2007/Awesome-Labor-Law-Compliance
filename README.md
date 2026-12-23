@@ -1,6 +1,6 @@
 # Awesome-Labor-Law-Compliance
 
-# Top Labor Law Compliance Ecosystem
+## Top Labor Law Compliance Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Labor Law Posters, Statutory Compliance & Self-Hosted HR Compliance Engines*  
