@@ -43,9 +43,9 @@ The **Labor Law Compliance & Poster Services** market is estimated at **$3.2–4
 
 ## 🌟 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Each badge links to the repo's stargazers page.*
 
-| Stars | Project | License | Description |
+| GitHub_Stars | Project | License | Description |
 |-------|---------|---------|-------------|
 | <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="Stars"/></a> | **[Frappe HRMS](https://github.com/frappe/hrms)** | GPL-3.0 | Full-featured open-source HR & Payroll (9,326★) — employee lifecycle, payroll, attendance, leave, recruitment, expense claims. Best for companies wanting a complete self-hosted HRIS. |
 | <a href="https://github.com/horilla/horilla-hr/stargazers"><img src="https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white" alt="Stars"/></a> | **[Horilla HR](https://github.com/horilla/horilla-hr)** | MIT | Free open-source HR software (1,575★) — employee management, recruitment, onboarding, leave, attendance, performance, offboarding. Django/React stack. |
@@ -65,7 +65,7 @@ The **Labor Law Compliance & Poster Services** market is estimated at **$3.2–4
 
 ### 🔧 Additional Notable Projects
 
-| Stars | Project | License | Focus |
+| GitHub_Stars | Project | License | Focus |
 |-------|---------|---------|-------|
 | <a href="https://github.com/ishandutta2007/Awesome-AI-HR/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-AI-HR?style=social&color=white" alt="Stars"/></a> | **[Awesome AI HR](https://github.com/ishandutta2007/Awesome-AI-HR)** | MIT | Curated list of AI HR Compliance Agents (19★) |
 | <a href="https://github.com/zoharbabin/due-diligence-agents/stargazers"><img src="https://img.shields.io/github/stars/zoharbabin/due-diligence-agents?style=social&color=white" alt="Stars"/></a> | **[Due Diligence Agents](https://github.com/zoharbabin/due-diligence-agents)** | Apache-2.0 | Legal/finance risk flags for compliance (150★) |
